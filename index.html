@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#190b12" />
+  <title>Untuk Seseorang yang Istimewa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <main id="app">
+    <section class="scene active" id="scene-flowers" aria-label="Pembuka">
+      <div class="intro-copy"><span class="eyebrow">A DAY MADE FOR YOU</span><h1>Today is<br><em>all about you.</em></h1><p>Ada sesuatu yang ingin aku tunjukkan...</p></div>
+      <div class="flower-field" aria-hidden="true">
+        <div class="flower f1">✿</div><div class="flower f2">✽</div><div class="flower f3">❀</div><div class="flower f4">✿</div><div class="flower f5">✽</div><div class="flower f6">❀</div><div class="flower f7">✿</div><div class="flower f8">✽</div><div class="flower f9">❀</div>
+      </div>
+      <button class="pill-button" data-next="cake">Mulai kejutan <span>↗</span></button>
+    </section>
+
+    <section class="scene" id="scene-cake" aria-label="Tiup lilin">
+      <span class="eyebrow">MAKE A WISH</span><h2>A wish just for you.</h2><p class="subcopy">Sebelum lanjut, buat satu harapan kecil. Lalu sentuh lilinnya.</p>
+      <div class="cake-wrap" id="candle" role="button" tabindex="0" aria-label="Sentuh lilin untuk memadamkannya">
+        <div class="flame" id="flame"></div><div class="candle-stick"><i></i></div>
+        <div class="cake cake-top"><span>✿</span></div><div class="cake cake-mid"><span>❀</span><span>✿</span></div><div class="cake cake-bottom"><span>❀</span><span>✿</span><span>❀</span></div><div class="plate"></div>
+      </div>
+      <p class="hint" id="cake-hint">Sentuh lilinnya untuk meniupnya ✧</p>
+      <button class="pill-button hidden" id="after-cake" data-next="gifts">Lanjutkan <span>↗</span></button>
+    </section>
+
+    <section class="scene" id="scene-gifts" aria-label="Hadiah kecil">
+      <span class="eyebrow">FOUR LITTLE THINGS</span><h2>A few things I wish for you.</h2><p class="subcopy">Pilih satu per satu. Semuanya punya arti.</p>
+      <div class="gift-grid">
+        <button class="gift" data-message="Aku berharap kamu mendapatkan kebahagiaan yang tidak pernah terasa sementara.
+Aku berharap kamu menemukan kedamaian di setiap aspek kehidupanmu.
+Aku berharap hari-harimu dipenuhi dengan senyuman tulus, kejutan-kejutan kecil, dan momen-momen yang indah.
+Aku berharap kamu memiliki kekuatan saat menghadapi kesulitan, kesabaran saat segala sesuatunya tidak berjalan sesuai rencana, serta keberanian untuk terus mengejar semua impianmu.
+
+Aku berharap kamu tidak perlu mempertanyakan nilai dirimu, tidak pernah merasa dirimu kurang, dan tidak pernah lupa betapa berharganya dirimu.
+
+Aku berharap hidup memperlakukanmu dengan lembut, hatimu selalu menemukan alasan untuk tersenyum, dan bahkan di hari-hari tersulitmu, kamu tetap tahu bahwa kamu layak mendapatkan semua hal indah yang ditawarkan dunia ini.
+
+Dan yang terpenting, aku berharap kamu mendapatkan kebahagiaan seumur hidup, bahkan dalam hal-hal yang paling sederhana sekalipun. Karena kamu layak untuk bahagia—bukan hanya hari ini, melainkan setiap hari. ♡"><span class="gift-icon">♡</span><small>01 / HAPPINESS</small><b>Kebahagiaan</b></button>
+        <button class="gift" data-message="Semoga kamu mendapatkan kebahagiaan yang tak berujung.
+Semoga kamu senantiasa sehat dan memiliki hati yang damai.
+Semoga pagi-pagimu indah dan malam-malammu tenang.
+Semoga kamu meraih kesuksesan dalam segala hal yang telah kamu upayakan dengan keras.
+Semoga impian-impianmu terwujud, satu demi satu.
+Semoga kamu selalu dikelilingi oleh orang-orang yang tulus.
+Semoga kamu memiliki keberanian untuk menghadapi setiap tantangan.
+Semoga kamu memiliki lebih banyak alasan untuk tersenyum daripada alasan untuk menangis.
+Semoga kamu tidak pernah kehilangan jati dirimu saat mengejar impian-impianmu.
+Semoga kamu selalu merasa dicintai, dihargai, dan dianggap berharga.
+Semoga kamu mendapatkan segala hal baik yang mungkin belum kamu sadari bahwa kamu layak menerimanya.
+Dan yang terpenting, semoga hidup selalu bersikap baik kepadamu. Kamu layak mendapatkan begitu banyak hal yang indah. ♡"><span class="gift-icon">✧</span><small>02 / GOOD THINGS</small><b>Hal-hal baik</b></button>
+        <button class="gift" data-message="SAku berharap kamu selalu menemukan ketenangan, bahkan ketika dunia terasa begitu ramai dan melelahkan.
+
+Semoga hatimu tidak terlalu sering dibebani oleh hal-hal yang berada di luar kendalimu. Semoga pikiranmu selalu menemukan ruang untuk beristirahat, dan setiap kekhawatiran yang kamu simpan perlahan menemukan jawabannya.
+
+Aku berharap kamu bisa menjalani hari tanpa terlalu banyak mencemaskan hari esok, bisa tidur tanpa membawa beban pikiran, dan bisa tersenyum tanpa harus berpura-pura bahwa semuanya baik-baik saja.
+
+Semoga hidup selalu memberimu alasan untuk merasa tenang, aman, dan cukup dengan dirimu sendiri. ♡"><span class="gift-icon">☼</span><small>03 / PEACE</small><b>Ketenangan</b></button>
+        <button class="gift" data-message="Aku berharap kamu selalu dikelilingi oleh kasih sayang yang tulus, baik dari keluarga, terutama kedua orang tuamu, maupun dari orang-orang yang menyayangimu, termasuk aku.
+
+Semoga kamu tidak pernah merasa kekurangan cinta, selalu mendapatkan perhatian yang kamu butuhkan, dan tidak pernah meragukan betapa berharganya dirimu.
+
+Aku berharap kasih sayang dari kedua orang tuamu selalu menyertai setiap langkahmu, dan semoga aku juga bisa menjadi seseorang yang memberikan rasa nyaman, perhatian, serta cinta yang membuatmu merasa dihargai.
+
+Semoga kamu selalu tahu bahwa ada orang-orang yang menyayangimu, mendoakanmu, dan menginginkan hal-hal terbaik untuk hidupmu. ♡"><span class="gift-icon">❀</span><small>04 / LOVE</small><b>Kasih sayang</b></button>
+      </div>
+      <div class="gift-message" id="gift-message" aria-live="polite">Sentuh salah satu hadiah untuk membukanya.</div>
+      <button class="pill-button" data-next="memories">Ada satu lagi <span>↗</span></button>
+    </section>
+
+    <section class="scene" id="scene-memories" aria-label="Kolase foto">
+      <span class="eyebrow">LITTLE PIECES OF YOU</span><h2>Every memory is a little treasure.</h2><p class="subcopy">Beberapa potongan kecil yang membuat hari-hari terasa lebih indah.</p>
+      <div class="heart-collage" id="collage">
+        <div class="photo p1"><image src="assets/P1.jpeg" width="100%" height="80"></div><div class="photo p2"><image src="assets/P2.jpeg" width="100%" height="80"></div><div class="photo p3"><image src="assets/P3.jpeg" width="100%" height="80"></div><div class="photo p4"><image src="assets/P4.jpeg" width="100%" height="100%"></div><div class="photo p5"><image src="assets/P5.jpeg" width="100%" height="80"></div><div class="photo p6"><image src="assets/P6.jpeg" width="100%" height="100%"></div><div class="photo p7"><image src="assets/P7.jpeg" width="100%" height="80"></div><div class="photo p8"><image src="assets/P8.jpeg" width="100%" height="100%"></div><div class="photo p9"><image src="assets/P9.jpeg" width="100%" height="100%"></div><div class="photo p10"><image src="assets/P10.jpeg" width="100%" height="80"></div><div class="photo p11"><image src="assets/P11.jpeg" width="100%" height="80"></div><div class="photo p12"><image src="assets/P12.jpeg" width="100%" height="80"></div><div class="photo p13"><image src="assets/P13.jpeg" width="100%" height="80"></div>
+      </div>
+      <p class="caption"><br><br><br>
+      A thousand little moments, all worth keeping.</p>
+      <button class="pill-button" data-next="letter">Baca surat kecilku <span>↗</span></button>
+    </section>
+
+    <section class="scene" id="scene-letter" aria-label="Surat">
+      <span class="eyebrow">A LETTER FOR YOU</span><h2>Some words from my heart.</h2>
+      <article class="letter-paper"><div class="letter-date">ON YOUR SPECIAL DAY</div><p>Untuk seseorang yang istimewa,</p><p>Selamat bertambah usia. Terima kasih sudah hadir dan menjadi dirimu sendiri. Aku berharap di usia yang baru ini, kamu semakin dekat dengan semua hal yang selama ini kamu doakan.</p><p>Semoga langkahmu selalu dimudahkan, hatimu dijaga dari hal-hal yang menyakitkan, dan senyummu punya banyak alasan untuk terus hadir. Kalau suatu hari terasa berat, ingatlah bahwa kamu sudah melewati begitu banyak hal sampai bisa berada di titik ini.</p><p>Tetap jadi dirimu yang hangat, kuat, dan penuh warna. Jangan terlalu keras pada diri sendiri, ya. Kamu layak mendapatkan kebahagiaan yang baik.</p><p class="sign">With all my heart, <br><em>Someone who cares deeply about you.</em></p></article>
+      <button class="pill-button" data-next="final">Satu kejutan terakhir <span>↗</span></button>
+    </section>
+
+    <section class="scene" id="scene-final" aria-label="Kartu ucapan akhir">
+      <div class="final-card"><div class="card-ornament">✦　❀　✦</div><span class="eyebrow">HAPPY BIRTHDAY</span><image src="assets/P15.jpeg" width="100%" height="100%"><div class="thin-line"></div><p>Semoga tahun ini menjadi salah satu bab paling indah dalam cerita hidupmu.</p><strong>Happy Birthday, Destia Nurfauziah, My Princess ♡</strong><div class="card-ornament bottom">✧　♡　✧</div></div>
+      <button class="pill-button" id="restart">Ulangi dari awal <span>↻</span></button>
+    </section>
+  </main>
+  <div class="progress"><span id="progress-bar"></span></div>
+  <div class="sound-note">♡ MADE WITH LOVE ♡ <br>-R.A</div>
+  <script src="script.js"></script>
+</body>
+</html>
